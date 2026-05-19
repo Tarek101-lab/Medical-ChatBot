@@ -1,0 +1,294 @@
+[
+  {
+    "timestamp": "2026-05-16T23:43:20.929324",
+    "confirmed": [
+      "shortness_of_breath",
+      "anxiety",
+      "fatigue",
+      "exercise_intolerance",
+      "dizziness",
+      "sweating",
+      "rapid_heart_rate"
+    ],
+    "denied": [
+      "pale_skin",
+      "headache",
+      "weight_loss",
+      "swollen_legs",
+      "fainting",
+      "irregular_heartbeat",
+      "chest_pain"
+    ],
+    "predicted": "Mitral Regurgitation",
+    "context": [
+      "i feel like im dying",
+      "yes",
+      "yes",
+      "no",
+      "yes",
+      "yes",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "yes",
+      "yes",
+      "no",
+      "yes"
+    ],
+    "corrected": null
+  },
+  {
+    "timestamp": "2026-05-16T23:44:24.865181",
+    "confirmed": [
+      "arm_hanging_limply"
+    ],
+    "denied": [
+      "Erb_palsy_in_infants"
+    ],
+    "predicted": "Brachial Plexus Injury",
+    "context": [
+      "i feel like my arm hurts",
+      "no"
+    ],
+    "corrected": null
+  },
+  {
+    "timestamp": "2026-05-16T23:44:47.953527",
+    "confirmed": [
+      "arm_hanging_limply"
+    ],
+    "denied": [
+      "Erb_palsy_in_infants"
+    ],
+    "predicted": "Brachial Plexus Injury",
+    "context": [
+      "my arm hurts",
+      "no"
+    ],
+    "corrected": "Stroke"
+  },
+  {
+    "timestamp": "2026-05-16T23:46:20.065460",
+    "confirmed": [
+      "arm_pain"
+    ],
+    "denied": [
+      "chest_pain",
+      "neck_pain",
+      "jaw_pain"
+    ],
+    "predicted": "Heart Attack",
+    "context": [
+      "i feel arm pain",
+      "no",
+      "no",
+      "no"
+    ],
+    "corrected": "Stroke"
+  },
+  {
+    "timestamp": "2026-05-16T23:46:34.659703",
+    "confirmed": [
+      "arm_hanging_limply"
+    ],
+    "denied": [
+      "Erb_palsy_in_infants"
+    ],
+    "predicted": "Brachial Plexus Injury",
+    "context": [
+      "i feel like my arm hurts",
+      "no"
+    ],
+    "corrected": "Stroke"
+  },
+  {
+    "timestamp": "2026-05-16T23:46:45.617709",
+    "confirmed": [
+      "arm_hanging_limply"
+    ],
+    "denied": [
+      "Erb_palsy_in_infants"
+    ],
+    "predicted": "Brachial Plexus Injury",
+    "context": [
+      "my arm hurts",
+      "no"
+    ],
+    "corrected": "Stroke"
+  },
+  {
+    "timestamp": "2026-05-16T23:46:59.369456",
+    "confirmed": [
+      "arm_hanging_limply"
+    ],
+    "denied": [
+      "Erb_palsy_in_infants"
+    ],
+    "predicted": "Brachial Plexus Injury",
+    "context": [
+      "my arm hurts",
+      "no"
+    ],
+    "corrected": "Stroke"
+  },
+  {
+    "timestamp": "2026-05-16T23:47:25.265238",
+    "confirmed": [
+      "inability_to_lift_arm",
+      "arm_hanging_limply"
+    ],
+    "denied": [],
+    "predicted": "Brachial Plexus Injury",
+    "context": [
+      "my arm hurts",
+      "mp",
+      "yes"
+    ],
+    "corrected": "Stroke"
+  },
+  {
+    "timestamp": "2026-05-16T23:47:53.617763",
+    "confirmed": [
+      "neck_pain",
+      "arm_pain"
+    ],
+    "denied": [],
+    "predicted": "Cervical Spondylosis",
+    "context": [
+      "i have arm pain",
+      "yes"
+    ],
+    "corrected": "Stroke"
+  },
+  {
+    "timestamp": "2026-05-16T23:59:21.457729",
+    "confirmed": [
+      "sudden_severe_abdominal_pain_in_child"
+    ],
+    "denied": [
+      "currant_jelly_stool",
+      "palpable_abdominal_mass"
+    ],
+    "predicted": "Intussusception",
+    "context": [
+      "i have severe pain in stomach",
+      "no",
+      "no"
+    ],
+    "corrected": null
+  },
+  {
+    "timestamp": "2026-05-17T00:00:39.537862",
+    "confirmed": [
+      "abdominal_pain_in_children",
+      "food_getting_stuck"
+    ],
+    "denied": [],
+    "predicted": "Eosinophilic Esophagitis",
+    "context": [
+      "i feel pain in stomach",
+      "yes"
+    ],
+    "corrected": null
+  },
+  {
+    "timestamp": "2026-05-17T00:01:08.954064",
+    "confirmed": [],
+    "denied": [
+      "fatigue"
+    ],
+    "predicted": "Stroke",
+    "context": [
+      "i want to kill you",
+      "no"
+    ],
+    "corrected": null
+  },
+  {
+    "timestamp": "2026-05-17T12:13:07.624978",
+    "confirmed": [
+      "joint_pain",
+      "shortness_of_breath",
+      "muscle_pain",
+      "headache",
+      "fever",
+      "fatigue"
+    ],
+    "denied": [
+      "dizziness",
+      "weight_loss"
+    ],
+    "predicted": "Brucellosis",
+    "context": [
+      "i feel like i have a fever",
+      "yes",
+      "no",
+      "yes",
+      "yes",
+      "no",
+      "yes",
+      "yes"
+    ],
+    "corrected": null
+  },
+  {
+    "timestamp": "2026-05-17T12:17:20.721383",
+    "confirmed": [
+      "pain_with_exercise",
+      "back_of_ankle_pain"
+    ],
+    "denied": [
+      "heel_pain",
+      "swelling_at_heel"
+    ],
+    "predicted": "Achilles Tendinitis",
+    "context": [
+      "my back hurts",
+      "yes",
+      "no",
+      "no"
+    ],
+    "corrected": null
+  },
+  {
+    "timestamp": "2026-05-17T12:20:22.249831",
+    "confirmed": [],
+    "denied": [
+      "fatigue"
+    ],
+    "predicted": "Heart Failure",
+    "context": [
+      "what",
+      "no"
+    ],
+    "corrected": "Stroke"
+  },
+  {
+    "timestamp": "2026-05-17T21:11:59.678933",
+    "confirmed": [],
+    "denied": [
+      "fatigue"
+    ],
+    "predicted": "Primary Aldosteronism",
+    "context": [
+      "i am dying",
+      "no"
+    ],
+    "corrected": "Dengue Fever"
+  },
+  {
+    "timestamp": "2026-05-17T21:12:25.183321",
+    "confirmed": [],
+    "denied": [
+      "fatigue"
+    ],
+    "predicted": "Primary Aldosteronism",
+    "context": [
+      "i am dying",
+      "no"
+    ],
+    "corrected": null
+  }
+]
